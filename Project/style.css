@@ -1,0 +1,231 @@
+ 
+body {
+  margin: 0;
+  font-family: Arial;
+}
+ 
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  /* height: 250px; */
+  padding: 15px;
+}
+ 
+h1{
+  margin: 0;
+}
+ 
+.banner {
+  background: purple;
+  color: white;
+  text-align: center;
+  padding: 70px;
+}
+
+.about{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+}
+
+.about1{
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.courses {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 15px;
+  padding: 15px;
+}
+ 
+.card {
+  flex: 0 1 500px;
+  border: 1px solid gray;
+  padding: 20px;
+  min-width: 0;
+  text-align: center;
+}
+ 
+.courses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+ 
+.card {
+   position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  background: red;
+  color: white;
+  padding: 5px;
+}
+
+.Rate{
+  position:relative;
+  text-align: center;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  padding: 5px;
+}
+
+.Rate:hover{
+  position: relative;
+  text-align: center;
+  top: 5px;
+  right: 5px;
+  background: green;
+  color: white;
+  padding: 5px;
+  cursor: pointer;
+}
+.button:hover{
+  position: relative;
+  text-align: center;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  padding: 5px;
+  cursor: pointer;
+}
+ 
+.join-btn {
+  display: block;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: purple;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+} 
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+}
+
+ 
+.banner {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+ 
+.courses {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+ 
+ .courses{
+  grid-template-columns: 1fr;
+ }
+ 
+  /* Tablet*/
+  @media(min-width:601px){
+    .courses{
+      grid-template-columns: repeat(2,1fr);
+    }
+  }
+  /*desktop*/
+
+  @media (min-width:1025px){
+    .courses{
+      grid-template-columns: repeat(3,1fr);
+    }
+  }
+
+ 
+.card img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+
+ 
+@media (max-width: 600px) {
+  .header{
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+  .header input{
+    order: 3;
+    flex-basis: 100%;
+
+  }
+  .page{
+    grid-template-columns: 1fr;
+    grid-template-areas: "side" "main";
+  }
+}
+
+ 
+html {
+  font-size: 16px;
+}
+ 
+.banner h2 {
+  font-size: 2rem;
+}
+ 
+.card {
+  padding: 1rem;
+}
+ 
+.banner {
+  width: 100%;
+  min-height: 30vh;
+}
+
+.header a:hover{
+  color: rgb(21 212 40);
+}
+
+.card{
+  transition: transform 3.3s ease,
+              background-color 4.3s linear,
+              border-color 5.3s ease-in-out;
+}
+
+.card:hover{
+  background-color: blueviolet;
+  border-color: purple;
+  transform: translateX(-5px);
+  transform: scale(1.5);
+  transform: rotate(-360deg);
+
+}
+
+@keyframes bannerIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.banner h2{
+  animation: bannerIn 5s ease-in-out infinite;
+}
